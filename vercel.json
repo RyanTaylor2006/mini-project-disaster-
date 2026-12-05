@@ -5,14 +5,7 @@
   "functions": {
     "api/index.py": {
       "maxDuration": 60,
-      "includeFiles": "{backend/**,datasets/inventory.csv,datasets/shelter_infrastructure.parquet,notebooks/impact_prediction_model.pkl}"
+      "includeFiles": "{backend/**,frontend/dist/**,datasets/inventory.csv,datasets/shelter_infrastructure.parquet,notebooks/impact_prediction_model.pkl}"
     }
-  },
-  "rewrites": [
-    { "source": "/api/(.*)", "destination": "/api/index.py" },
-    { "source": "/health", "destination": "/api/index.py" },
-    { "source": "/docs", "destination": "/api/index.py" },
-    { "source": "/openapi.json", "destination": "/api/index.py" },
-    { "source": "/(.*)", "destination": "/index.html" }
-  ]
+  }
 }
